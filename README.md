@@ -8,6 +8,7 @@ Nepal · Information Science and Engineering, Atria Institute of Technology, Ben
 
 [![Email](https://img.shields.io/badge/Email-tekchau21%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:tekchau21@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-NepThunder-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NepThunder)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nepthunder.github.io-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://nepthunder.github.io)
 
 </div>
 
