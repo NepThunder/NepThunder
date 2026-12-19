@@ -36,7 +36,7 @@ Measured on the same device and settings: **48.3% CPU and 33.8 MB memory**, agai
 </td>
 <td width="50%" valign="top">
 
-### [Post Scheduler](https://github.com/KarinaFromAespa/post-scheduler)
+### [Post Scheduler](https://github.com/NepThunder/post-scheduler)
 
 Schedules posts, reels and stories for Facebook Pages, in daily production use. Its own durable queue and one-minute publisher loop mean scheduling is not bound by Facebook's ten-minute minimum.
 
