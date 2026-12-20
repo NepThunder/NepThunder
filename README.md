@@ -16,7 +16,7 @@ Nepal · Information Science and Engineering, Atria Institute of Technology, Ben
 
 ## About
 
-I build Android apps and the backend services behind them. Most of my work is in Kotlin, Flutter and Rust, and I care about how software performs on real devices, so I measure before I claim. I have been programming for about nine years across personal, academic, open-source and paid work.
+I build Android apps and the backend services behind them. Most of my work is in Kotlin, Flutter and Rust, and I care about how software performs on real devices, so I measure before I claim.
 
 From July to September 2024 I worked as a contract Android developer on Nutraclan, an AI nutrition app built with Flutter. I was the only developer on the Android side, working alongside a separate backend developer. The work included migrating Firebase to a project under the client's own account, replacing a discontinued dependency that was crashing the app, and taking it through closed testing and the Google Play release process.
 
